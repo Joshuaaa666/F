@@ -2,7 +2,8 @@
 *.zip
 *.pth
 *.ckpt
-
+*.whl
+*.log
 **/__pycache__/
 .gradio/
 
